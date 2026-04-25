@@ -1,0 +1,8 @@
+# IMU Sim CLI — Python dependencies
+#
+# Core (required)
+pyserial>=3.5          # serial port detection & communication
+#
+# Optional — install only if you want numpy-based filtering later
+# numpy>=1.24
+# scipy>=1.10          # Madgwick / Mahony filter helpers
